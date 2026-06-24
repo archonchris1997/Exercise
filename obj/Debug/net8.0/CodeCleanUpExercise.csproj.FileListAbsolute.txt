@@ -1,0 +1,14 @@
+/Users/cristian/Downloads/CodeCleanUpExercise 4/bin/Debug/net8.0/CodeCleanUpExercise
+/Users/cristian/Downloads/CodeCleanUpExercise 4/bin/Debug/net8.0/CodeCleanUpExercise.deps.json
+/Users/cristian/Downloads/CodeCleanUpExercise 4/bin/Debug/net8.0/CodeCleanUpExercise.runtimeconfig.json
+/Users/cristian/Downloads/CodeCleanUpExercise 4/bin/Debug/net8.0/CodeCleanUpExercise.dll
+/Users/cristian/Downloads/CodeCleanUpExercise 4/bin/Debug/net8.0/CodeCleanUpExercise.pdb
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.AssemblyInfoInputs.cache
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.AssemblyInfo.cs
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.csproj.CoreCompileInputs.cache
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.dll
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/refint/CodeCleanUpExercise.dll
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.pdb
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/CodeCleanUpExercise.genruntimeconfig.cache
+/Users/cristian/Downloads/CodeCleanUpExercise 4/obj/Debug/net8.0/ref/CodeCleanUpExercise.dll
